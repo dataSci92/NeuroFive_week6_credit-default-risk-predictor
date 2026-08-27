@@ -78,7 +78,7 @@ The app will open at `http://localhost:8501`.
 
 ## Data Source
 
-Yeh, I. C. (2016). Default of Credit Card Clients [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C55S3H
+Yeh, I. C. (2016). Default of Credit Card Clients [Dataset]. UCI Machine Learning Repository.
 
 ## Author
 
